@@ -1,0 +1,43 @@
+name: Add a Muse Image 2 prompt
+description: Share a verified Meta Muse Image 2.0 prompt (text-to-image or 1-10 reference edit) and the creator's original post or source link.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original post or source URL
+      description: Link to the public post, blog, or example page showing the Muse Image 2.0 output image.
+      placeholder: https://x.com/creator/status/123456789
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt verbatim as published. Include any @Image1/@Image2 reference instructions for edits.
+    validations:
+      required: true
+  - type: input
+    id: image-title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation mode
+      options:
+        - text-to-image
+        - edit
+    validations:
+      required: true
+  - type: input
+    id: ref-count
+    attributes:
+      label: Reference image count (for edits)
+      description: Leave as 0 for text-to-image, or enter 1 to 10 for edit/multi-image composition prompts.
+      placeholder: '0'
+    validations:
+      required: false
