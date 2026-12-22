@@ -414,8 +414,8 @@ LABELS = {
 }
 
 
-def freebeat_url():
-    return PAGE_URL
+def freebeat_url(entry):
+    return f"{PAGE_URL}&prompt_id={entry['id']}"
 
 
 def readme_path(language):
@@ -432,7 +432,7 @@ def image_link(entry, width, prefix=""):
     preview = entry.get("preview") or ""
     if not preview:
         return ""
-    url = escape(freebeat_url(), quote=True)
+    url = escape(freebeat_url(entry), quote=True)
     title = escape(entry["title"], quote=True)
     path = f"{prefix}{preview}"
     return f'<a href="{url}"><img src="{path}" width="{width}" alt="{title}" title="{title}"></a>'
@@ -491,7 +491,7 @@ def render_entry(entry, labels, compact, prefix=""):
     else:
         meta.append(f"[@{entry['creator']}]({entry['post_url']})")
     meta.append(mode_tag(entry, labels))
-    meta.append(f"**[{labels.try_it} →]({freebeat_url()})**")
+    meta.append(f"**[{labels.try_it} →]({freebeat_url(entry)})**")
 
     lines = [
         f'<a id="{entry_id}"></a>',
@@ -544,7 +544,7 @@ def render_readme(language, grouped, compact):
         "",
         f"**{counts}**",
         "",
-        f"**[▶ {labels.make} →]({freebeat_url()})**",
+        f"**[▶ {labels.make} →]({PAGE_URL})**",
         "",
         labels.intro,
         "",

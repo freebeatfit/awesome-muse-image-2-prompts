@@ -4,9 +4,9 @@
 
 在找 Meta Muse Video 2.0 提示词？请查看姊妹仓库：[Awesome Muse Video 2 Prompts](https://github.com/freebeatfit/awesome-muse-video-2-prompts)。
 
-<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/fal-meridian-magazine.jpg" width="240" alt="Meridian Magazine Rooftop Beekeeper Spread" title="Meridian Magazine Rooftop Beekeeper Spread"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/openrouter-spring-storefront-edit.jpg" width="240" alt="Winter-to-Spring Cherry Blossom Storefront Edit" title="Winter-to-Spring Cherry Blossom Storefront Edit"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/higgsfield-comic-page-swap.jpg" width="240" alt="Two Real People Drawn Into a Flat-Color Comic Page" title="Two Real People Drawn Into a Flat-Color Comic Page"></a></p>
-<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-01-desert-delivery.jpg" width="240" alt="Desert Diner Birthday Cake Delivery" title="Desert Diner Birthday Cake Delivery"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-02-uyuni.jpg" width="240" alt="Salar de Uyuni Wet-Season Mirror" title="Salar de Uyuni Wet-Season Mirror"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-12-origami-herd.jpg" width="240" alt="Life-Size Folded Paper Deer Herd in Snow" title="Life-Size Folded Paper Deer Herd in Snow"></a></p>
-<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-ceramic-turn2.jpg" width="240" alt="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta" title="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-brightwater-end-card.jpg" width="240" alt="Brightwater Poolside Advertising End Card" title="Brightwater Poolside Advertising End Card"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-pips-tea-hero.jpg" width="240" alt="Pip&#x27;s Tea Snowy Shop Website Hero Banner" title="Pip&#x27;s Tea Snowy Shop Website Hero Banner"></a></p>
+<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=fal-meridian-magazine"><img src="previews/fal-meridian-magazine.jpg" width="240" alt="Meridian Magazine Rooftop Beekeeper Spread" title="Meridian Magazine Rooftop Beekeeper Spread"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=openrouter-spring-storefront-edit"><img src="previews/openrouter-spring-storefront-edit.jpg" width="240" alt="Winter-to-Spring Cherry Blossom Storefront Edit" title="Winter-to-Spring Cherry Blossom Storefront Edit"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=higgsfield-comic-page-swap"><img src="previews/higgsfield-comic-page-swap.jpg" width="240" alt="Two Real People Drawn Into a Flat-Color Comic Page" title="Two Real People Drawn Into a Flat-Color Comic Page"></a></p>
+<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-01-desert-delivery"><img src="previews/meta-research-01-desert-delivery.jpg" width="240" alt="Desert Diner Birthday Cake Delivery" title="Desert Diner Birthday Cake Delivery"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-02-uyuni"><img src="previews/meta-research-02-uyuni.jpg" width="240" alt="Salar de Uyuni Wet-Season Mirror" title="Salar de Uyuni Wet-Season Mirror"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-12-origami-herd"><img src="previews/meta-research-12-origami-herd.jpg" width="240" alt="Life-Size Folded Paper Deer Herd in Snow" title="Life-Size Folded Paper Deer Herd in Snow"></a></p>
+<p align="center"><a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-ceramic-turn2"><img src="previews/meta-cookbook-ceramic-turn2.jpg" width="240" alt="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta" title="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-brightwater-end-card"><img src="previews/meta-cookbook-brightwater-end-card.jpg" width="240" alt="Brightwater Poolside Advertising End Card" title="Brightwater Poolside Advertising End Card"></a> <a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-pips-tea-hero"><img src="previews/meta-cookbook-pips-tea-hero.jpg" width="240" alt="Pip&#x27;s Tea Snowy Shop Website Hero Banner" title="Pip&#x27;s Tea Snowy Shop Website Hero Banner"></a></p>
 
 **共收录 43 条提示词（31 条公开发布含预览图 · 12 条 Freebeat 原创），每日更新**
 
@@ -41,9 +41,9 @@ Meta 于 2026 年 12 月 16 日发布 **Muse Image 2.0**，支持文生图以及
 <a id="fal-burnt-orange-armchair"></a>
 ### Burnt-Orange Suede Armchair and Dusty Lilac Wall Restyle
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/fal-burnt-orange-armchair.jpg" width="260" alt="Burnt-Orange Suede Armchair and Dusty Lilac Wall Restyle" title="Burnt-Orange Suede Armchair and Dusty Lilac Wall Restyle"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=fal-burnt-orange-armchair"><img src="previews/fal-burnt-orange-armchair.jpg" width="260" alt="Burnt-Orange Suede Armchair and Dusty Lilac Wall Restyle" title="Burnt-Orange Suede Armchair and Dusty Lilac Wall Restyle"></a>
 
-[@fal](https://fal.ai/models/meta/muse-image-2/edit/examples) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@fal](https://fal.ai/models/meta/muse-image-2/edit/examples) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fal-burnt-orange-armchair)**
 
 <details>
 <summary>提示词</summary>
@@ -57,9 +57,9 @@ Restyle the armchair as a collectible furniture piece upholstered in burnt-orang
 <a id="meta-cookbook-brightwater-sheet"></a>
 ### Brightwater Yuzu Can Three-Angle Product Sheet
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-brightwater-sheet.jpg" width="260" alt="Brightwater Yuzu Can Three-Angle Product Sheet" title="Brightwater Yuzu Can Three-Angle Product Sheet"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-brightwater-sheet"><img src="previews/meta-cookbook-brightwater-sheet.jpg" width="260" alt="Brightwater Yuzu Can Three-Angle Product Sheet" title="Brightwater Yuzu Can Three-Angle Product Sheet"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-brightwater-sheet)**
 
 <details>
 <summary>提示词</summary>
@@ -73,9 +73,9 @@ A product reference sheet of the can from @Image1, shown three times side by sid
 <a id="meta-cookbook-ceramic-turn1"></a>
 ### Kiln &amp; Tide Poster Headline Swap to Winter Blend
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-ceramic-turn1.jpg" width="260" alt="Kiln &amp; Tide Poster Headline Swap to Winter Blend" title="Kiln &amp; Tide Poster Headline Swap to Winter Blend"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-ceramic-turn1"><img src="previews/meta-cookbook-ceramic-turn1.jpg" width="260" alt="Kiln &amp; Tide Poster Headline Swap to Winter Blend" title="Kiln &amp; Tide Poster Headline Swap to Winter Blend"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-ceramic-turn1)**
 
 <details>
 <summary>提示词</summary>
@@ -89,9 +89,9 @@ Change only the headline at the top from "Warm Up Season" to "Winter Blend", in 
 <a id="meta-cookbook-ceramic-turn2"></a>
 ### Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-ceramic-turn2.jpg" width="260" alt="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta" title="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-ceramic-turn2"><img src="previews/meta-cookbook-ceramic-turn2.jpg" width="260" alt="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta" title="Kiln &amp; Tide Mug Glaze Edit to Warm Terracotta"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-ceramic-turn2)**
 
 <details>
 <summary>提示词</summary>
@@ -105,9 +105,9 @@ Change only the mug's glaze color from deep teal to a warm terracotta, keeping i
 <a id="meta-cookbook-explainer-stage2"></a>
 ### Moka Pot vs. Siphon Explainer Edit: Water Rising
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-explainer-stage2.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Water Rising" title="Moka Pot vs. Siphon Explainer Edit: Water Rising"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-explainer-stage2"><img src="previews/meta-cookbook-explainer-stage2.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Water Rising" title="Moka Pot vs. Siphon Explainer Edit: Water Rising"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-explainer-stage2)**
 
 <details>
 <summary>提示词</summary>
@@ -121,9 +121,9 @@ The same explainer illustration a little later in both brewing processes. Change
 <a id="meta-cookbook-explainer-stage3"></a>
 ### Moka Pot vs. Siphon Explainer Edit: Siphon Burner Off
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-explainer-stage3.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Siphon Burner Off" title="Moka Pot vs. Siphon Explainer Edit: Siphon Burner Off"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-explainer-stage3"><img src="previews/meta-cookbook-explainer-stage3.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Siphon Burner Off" title="Moka Pot vs. Siphon Explainer Edit: Siphon Burner Off"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-explainer-stage3)**
 
 <details>
 <summary>提示词</summary>
@@ -137,9 +137,9 @@ The same explainer illustration a little later in both brewing processes. Change
 <a id="meta-cookbook-explainer-stage4"></a>
 ### Moka Pot vs. Siphon Explainer Edit: Final Coffee Levels
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-explainer-stage4.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Final Coffee Levels" title="Moka Pot vs. Siphon Explainer Edit: Final Coffee Levels"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-explainer-stage4"><img src="previews/meta-cookbook-explainer-stage4.jpg" width="260" alt="Moka Pot vs. Siphon Explainer Edit: Final Coffee Levels" title="Moka Pot vs. Siphon Explainer Edit: Final Coffee Levels"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-explainer-stage4)**
 
 <details>
 <summary>提示词</summary>
@@ -153,9 +153,9 @@ Change only the moka pot on the left: raise the dark brown coffee in the top col
 <a id="openrouter-spring-storefront-edit"></a>
 ### Winter-to-Spring Cherry Blossom Storefront Edit
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/openrouter-spring-storefront-edit.jpg" width="260" alt="Winter-to-Spring Cherry Blossom Storefront Edit" title="Winter-to-Spring Cherry Blossom Storefront Edit"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=openrouter-spring-storefront-edit"><img src="previews/openrouter-spring-storefront-edit.jpg" width="260" alt="Winter-to-Spring Cherry Blossom Storefront Edit" title="Winter-to-Spring Cherry Blossom Storefront Edit"></a>
 
-[@OpenRouter](https://openrouter.ai/meta/muse-image-2) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@OpenRouter](https://openrouter.ai/meta/muse-image-2) · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=openrouter-spring-storefront-edit)**
 
 <details>
 <summary>提示词</summary>
@@ -169,7 +169,7 @@ Transform this winter evening scene into a bright golden-hour spring afternoon: 
 <a id="fb-orig-01-wardrobe-swap-portrait"></a>
 ### Single-Detail Wardrobe Swap Keeping Face and Window Light
 
-**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-01-wardrobe-swap-portrait)**
 
 <details>
 <summary>提示词</summary>
@@ -183,7 +183,7 @@ Edit @Image1. Change only the subject's jacket to a heavy structured olive-drab 
 <a id="fb-orig-02-relight-golden-hour"></a>
 ### Overcast Street Portrait Relit to Late Golden Hour
 
-**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-02-relight-golden-hour)**
 
 <details>
 <summary>提示词</summary>
@@ -197,7 +197,7 @@ Relight @Image1 from flat overcast daylight to low late-afternoon golden hour su
 <a id="fb-orig-03-new-camera-angle"></a>
 ### Consistent Three-Quarter Back Angle of the Same Subject and Room
 
-**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-03-new-camera-angle)**
 
 <details>
 <summary>提示词</summary>
@@ -214,9 +214,9 @@ Re-photograph the exact same scene, room, and person from @Image1 from a new cam
 <a id="higgsfield-comic-page-swap"></a>
 ### Two Real People Drawn Into a Flat-Color Comic Page
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/higgsfield-comic-page-swap.jpg" width="260" alt="Two Real People Drawn Into a Flat-Color Comic Page" title="Two Real People Drawn Into a Flat-Color Comic Page"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=higgsfield-comic-page-swap"><img src="previews/higgsfield-comic-page-swap.jpg" width="260" alt="Two Real People Drawn Into a Flat-Color Comic Page" title="Two Real People Drawn Into a Flat-Color Comic Page"></a>
 
-[@higgsfield.studio](https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield) · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@higgsfield.studio](https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield) · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=higgsfield-comic-page-swap)**
 
 <details>
 <summary>提示词</summary>
@@ -230,9 +230,9 @@ Edit the third reference image. Replace the girl with the woman from the first r
 <a id="higgsfield-two-color-comic-swap"></a>
 ### Cobalt-Blue and Coral Two-Color Print Comic Swap
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/higgsfield-two-color-comic-swap.jpg" width="260" alt="Cobalt-Blue and Coral Two-Color Print Comic Swap" title="Cobalt-Blue and Coral Two-Color Print Comic Swap"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=higgsfield-two-color-comic-swap"><img src="previews/higgsfield-two-color-comic-swap.jpg" width="260" alt="Cobalt-Blue and Coral Two-Color Print Comic Swap" title="Cobalt-Blue and Coral Two-Color Print Comic Swap"></a>
 
-[@higgsfield.studio](https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield) · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@higgsfield.studio](https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield) · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=higgsfield-two-color-comic-swap)**
 
 <details>
 <summary>提示词</summary>
@@ -246,9 +246,9 @@ Edit the third reference image. Replace the girl with the woman from the first r
 <a id="meta-cookbook-brightwater-end-card"></a>
 ### Brightwater Poolside Advertising End Card
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-brightwater-end-card.jpg" width="260" alt="Brightwater Poolside Advertising End Card" title="Brightwater Poolside Advertising End Card"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-brightwater-end-card"><img src="previews/meta-cookbook-brightwater-end-card.jpg" width="260" alt="Brightwater Poolside Advertising End Card" title="Brightwater Poolside Advertising End Card"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-brightwater-end-card)**
 
 <details>
 <summary>提示词</summary>
@@ -262,9 +262,9 @@ A photorealistic advertising end card at the height of the can. The can from @Im
 <a id="meta-cookbook-brightwater-opening"></a>
 ### Brightwater Can Color-Matched Orchard Opening Frame
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-brightwater-opening.jpg" width="260" alt="Brightwater Can Color-Matched Orchard Opening Frame" title="Brightwater Can Color-Matched Orchard Opening Frame"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-brightwater-opening"><img src="previews/meta-cookbook-brightwater-opening.jpg" width="260" alt="Brightwater Can Color-Matched Orchard Opening Frame" title="Brightwater Can Color-Matched Orchard Opening Frame"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/single-image-product-ad) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-brightwater-opening)**
 
 <details>
 <summary>提示词</summary>
@@ -278,9 +278,9 @@ Change the color of the can's body in @Image1 to the soft, pale butter-yellow of
 <a id="meta-cookbook-pips-tea-hero"></a>
 ### Pip&#x27;s Tea Snowy Shop Website Hero Banner
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-pips-tea-hero.jpg" width="260" alt="Pip&#x27;s Tea Snowy Shop Website Hero Banner" title="Pip&#x27;s Tea Snowy Shop Website Hero Banner"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-pips-tea-hero"><img src="previews/meta-cookbook-pips-tea-hero.jpg" width="260" alt="Pip&#x27;s Tea Snowy Shop Website Hero Banner" title="Pip&#x27;s Tea Snowy Shop Website Hero Banner"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/muse-code-image-video-tools) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/muse-code-image-video-tools) · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-pips-tea-hero)**
 
 <details>
 <summary>提示词</summary>
@@ -294,7 +294,7 @@ Wide website hero banner for Pip's Tea: the felt hedgehog from @Image1 pours tea
 <a id="fb-orig-04-lookbook-4-refs"></a>
 ### Four-Reference Editorial Lookbook Shoot on a Concrete Pier
 
-**Freebeat original** · `编辑 · 4 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 4 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-04-lookbook-4-refs)**
 
 <details>
 <summary>提示词</summary>
@@ -308,7 +308,7 @@ Full-length fashion editorial photograph on the weathered concrete pier from @Im
 <a id="fb-orig-05-band-poster-6-refs"></a>
 ### Six-Reference Indie Band Tour Poster With Venue and Stage Gear
 
-**Freebeat original** · `编辑 · 6 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 6 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-05-band-poster-6-refs)**
 
 <details>
 <summary>提示词</summary>
@@ -322,7 +322,7 @@ Screen-printed concert tour poster photographed flat on off-white cotton stock, 
 <a id="fb-orig-06-dinner-table-10-refs"></a>
 ### Ten-Reference Overhead Dinner Table Flat Lay Combining Props and Dishes
 
-**Freebeat original** · `编辑 · 10 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `编辑 · 10 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-06-dinner-table-10-refs)**
 
 <details>
 <summary>提示词</summary>
@@ -339,9 +339,9 @@ Strict top-down editorial food photograph of a candlelit wooden dining table sty
 <a id="fal-meridian-magazine"></a>
 ### Meridian Magazine Rooftop Beekeeper Spread
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/fal-meridian-magazine.jpg" width="260" alt="Meridian Magazine Rooftop Beekeeper Spread" title="Meridian Magazine Rooftop Beekeeper Spread"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=fal-meridian-magazine"><img src="previews/fal-meridian-magazine.jpg" width="260" alt="Meridian Magazine Rooftop Beekeeper Spread" title="Meridian Magazine Rooftop Beekeeper Spread"></a>
 
-[@fal](https://fal.ai/models/meta/muse-image-2/examples) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@fal](https://fal.ai/models/meta/muse-image-2/examples) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fal-meridian-magazine)**
 
 <details>
 <summary>提示词</summary>
@@ -369,9 +369,9 @@ STYLE: Generous white margins, a strict grid, fine paper texture, a soft shadow 
 <a id="meta-cookbook-ceramic-turn0"></a>
 ### Kiln &amp; Tide Stoneware Mug Editorial Poster
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-ceramic-turn0.jpg" width="260" alt="Kiln &amp; Tide Stoneware Mug Editorial Poster" title="Kiln &amp; Tide Stoneware Mug Editorial Poster"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-ceramic-turn0"><img src="previews/meta-cookbook-ceramic-turn0.jpg" width="260" alt="Kiln &amp; Tide Stoneware Mug Editorial Poster" title="Kiln &amp; Tide Stoneware Mug Editorial Poster"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-ceramic-turn0)**
 
 <details>
 <summary>提示词</summary>
@@ -385,9 +385,9 @@ A clean editorial product poster for a fictional ceramics brand. In the center, 
 <a id="meta-cookbook-explainer-stage1"></a>
 ### Moka Pot vs. Siphon Cutaway Explainer (Stage 1)
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-explainer-stage1.jpg" width="260" alt="Moka Pot vs. Siphon Cutaway Explainer (Stage 1)" title="Moka Pot vs. Siphon Cutaway Explainer (Stage 1)"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-explainer-stage1"><img src="previews/meta-cookbook-explainer-stage1.jpg" width="260" alt="Moka Pot vs. Siphon Cutaway Explainer (Stage 1)" title="Moka Pot vs. Siphon Cutaway Explainer (Stage 1)"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/animate-an-explainer) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-explainer-stage1)**
 
 <details>
 <summary>提示词</summary>
@@ -407,9 +407,9 @@ Six labels in large, clean dark-gray sans-serif type, each with a thin straight 
 <a id="openrouter-winter-storefront"></a>
 ### Snowy Winter Evening Storefront With Cursive Neon Sign
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/openrouter-winter-storefront.jpg" width="260" alt="Snowy Winter Evening Storefront With Cursive Neon Sign" title="Snowy Winter Evening Storefront With Cursive Neon Sign"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=openrouter-winter-storefront"><img src="previews/openrouter-winter-storefront.jpg" width="260" alt="Snowy Winter Evening Storefront With Cursive Neon Sign" title="Snowy Winter Evening Storefront With Cursive Neon Sign"></a>
 
-[@OpenRouter](https://openrouter.ai/meta/muse-image-2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@OpenRouter](https://openrouter.ai/meta/muse-image-2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=openrouter-winter-storefront)**
 
 <details>
 <summary>提示词</summary>
@@ -423,7 +423,7 @@ Editorial architectural photograph of a contemporary neighborhood storefront on 
 <a id="fb-orig-07-vinyl-sleeve-typography"></a>
 ### Gatefold Vinyl Record Sleeve With Exact Tracklist Typography
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-07-vinyl-sleeve-typography)**
 
 <details>
 <summary>提示词</summary>
@@ -437,7 +437,7 @@ Overhead studio photograph of a matte heavyweight cardboard vinyl record sleeve 
 <a id="fb-orig-08-bistro-chalkboard-menu"></a>
 ### Parisian Corner Bistro Menu Board With Exact Prices and Sections
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-08-bistro-chalkboard-menu)**
 
 <details>
 <summary>提示词</summary>
@@ -451,7 +451,7 @@ Straight-on documentary photograph of a weathered wooden A-frame chalkboard menu
 <a id="fb-orig-09-architecture-cutaway"></a>
 ### Labeled Architectural Cutaway of a Timber Mountain Tea House
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-09-architecture-cutaway)**
 
 <details>
 <summary>提示词</summary>
@@ -468,9 +468,9 @@ Clean isometric architectural cutaway illustration of a compact Japanese cedar m
 <a id="meta-cookbook-pip-sheet"></a>
 ### Pip Felt Hedgehog Puppet Character Sheet
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-pip-sheet.jpg" width="260" alt="Pip Felt Hedgehog Puppet Character Sheet" title="Pip Felt Hedgehog Puppet Character Sheet"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-pip-sheet"><img src="previews/meta-cookbook-pip-sheet.jpg" width="260" alt="Pip Felt Hedgehog Puppet Character Sheet" title="Pip Felt Hedgehog Puppet Character Sheet"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/keep-characters-on-model) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/keep-characters-on-model) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-pip-sheet)**
 
 <details>
 <summary>提示词</summary>
@@ -484,9 +484,9 @@ Character sheet for a stop-motion animation puppet, photographed in a studio. Pi
 <a id="meta-cookbook-wren-sheet"></a>
 ### Wren Felt Sparrow Puppet Character Sheet
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-cookbook-wren-sheet.jpg" width="260" alt="Wren Felt Sparrow Puppet Character Sheet" title="Wren Felt Sparrow Puppet Character Sheet"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-cookbook-wren-sheet"><img src="previews/meta-cookbook-wren-sheet.jpg" width="260" alt="Wren Felt Sparrow Puppet Character Sheet" title="Wren Felt Sparrow Puppet Character Sheet"></a>
 
-[@meta-models](https://dev.meta.ai/docs/cookbook/keep-characters-on-model) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@meta-models](https://dev.meta.ai/docs/cookbook/keep-characters-on-model) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-cookbook-wren-sheet)**
 
 <details>
 <summary>提示词</summary>
@@ -500,9 +500,9 @@ Character sheet for a stop-motion animation puppet, photographed in a studio. Wr
 <a id="meta-research-03-one-orange"></a>
 ### Enormous Vintage Iron Orange Press
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-03-one-orange.jpg" width="260" alt="Enormous Vintage Iron Orange Press" title="Enormous Vintage Iron Orange Press"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-03-one-orange"><img src="previews/meta-research-03-one-orange.jpg" width="260" alt="Enormous Vintage Iron Orange Press" title="Enormous Vintage Iron Orange Press"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-03-one-orange)**
 
 <details>
 <summary>提示词</summary>
@@ -516,9 +516,9 @@ A deadpan editorial photograph of a sidewalk orange-juice stall built around an 
 <a id="meta-research-07-dakar-tailor"></a>
 ### Dakar Tailor Guiding Rust-Colored Fabric
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-07-dakar-tailor.jpg" width="260" alt="Dakar Tailor Guiding Rust-Colored Fabric" title="Dakar Tailor Guiding Rust-Colored Fabric"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-07-dakar-tailor"><img src="previews/meta-research-07-dakar-tailor.jpg" width="260" alt="Dakar Tailor Guiding Rust-Colored Fabric" title="Dakar Tailor Guiding Rust-Colored Fabric"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-07-dakar-tailor)**
 
 <details>
 <summary>提示词</summary>
@@ -532,7 +532,7 @@ A horizontal 3:2 working-life photograph taken from the end of a cutting table i
 <a id="fb-orig-10-medium-format-portrait"></a>
 ### Medium-Format Studio Editorial Portrait Through Ribbed Glass
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-10-medium-format-portrait)**
 
 <details>
 <summary>提示词</summary>
@@ -546,7 +546,7 @@ Editorial fashion portrait photographed on medium-format 120 color film, 110mm l
 <a id="fb-orig-11-double-exposure-35mm"></a>
 ### 35mm Film Double-Exposure Musician Portrait and Harbor Cranes
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-11-double-exposure-35mm)**
 
 <details>
 <summary>提示词</summary>
@@ -563,9 +563,9 @@ Authentic in-camera 35mm color-negative double exposure photograph combining two
 <a id="meta-research-01-desert-delivery"></a>
 ### Desert Diner Birthday Cake Delivery
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-01-desert-delivery.jpg" width="260" alt="Desert Diner Birthday Cake Delivery" title="Desert Diner Birthday Cake Delivery"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-01-desert-delivery"><img src="previews/meta-research-01-desert-delivery.jpg" width="260" alt="Desert Diner Birthday Cake Delivery" title="Desert Diner Birthday Cake Delivery"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-01-desert-delivery)**
 
 <details>
 <summary>提示词</summary>
@@ -579,9 +579,9 @@ A dryly comic road-film still in a wide, static composition outside an isolated 
 <a id="meta-research-06-interpreter-booth"></a>
 ### 1970s Simultaneous-Interpretation Booth Thriller
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-06-interpreter-booth.jpg" width="260" alt="1970s Simultaneous-Interpretation Booth Thriller" title="1970s Simultaneous-Interpretation Booth Thriller"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-06-interpreter-booth"><img src="previews/meta-research-06-interpreter-booth.jpg" width="260" alt="1970s Simultaneous-Interpretation Booth Thriller" title="1970s Simultaneous-Interpretation Booth Thriller"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-06-interpreter-booth)**
 
 <details>
 <summary>提示词</summary>
@@ -597,9 +597,9 @@ Photograph as a slightly underexposed 35mm negative brought up in a period relea
 <a id="meta-research-08-wrong-platform"></a>
 ### Young Soldier Stepping Onto an Autumn Platform
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-08-wrong-platform.jpg" width="260" alt="Young Soldier Stepping Onto an Autumn Platform" title="Young Soldier Stepping Onto an Autumn Platform"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-08-wrong-platform"><img src="previews/meta-research-08-wrong-platform.jpg" width="260" alt="Young Soldier Stepping Onto an Autumn Platform" title="Young Soldier Stepping Onto an Autumn Platform"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-08-wrong-platform)**
 
 <details>
 <summary>提示词</summary>
@@ -615,9 +615,9 @@ Photograph as a slightly underexposed 35mm negative brought up in a period relea
 <a id="meta-research-10-drydock-crown"></a>
 ### Giant Creature Climbing a Working Drydock
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-10-drydock-crown.jpg" width="260" alt="Giant Creature Climbing a Working Drydock" title="Giant Creature Climbing a Working Drydock"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-10-drydock-crown"><img src="previews/meta-research-10-drydock-crown.jpg" width="260" alt="Giant Creature Climbing a Working Drydock" title="Giant Creature Climbing a Working Drydock"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-10-drydock-crown)**
 
 <details>
 <summary>提示词</summary>
@@ -633,9 +633,9 @@ Photograph as a slightly underexposed 35mm negative brought up in a period relea
 <a id="meta-research-12-origami-herd"></a>
 ### Life-Size Folded Paper Deer Herd in Snow
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-12-origami-herd.jpg" width="260" alt="Life-Size Folded Paper Deer Herd in Snow" title="Life-Size Folded Paper Deer Herd in Snow"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-12-origami-herd"><img src="previews/meta-research-12-origami-herd.jpg" width="260" alt="Life-Size Folded Paper Deer Herd in Snow" title="Life-Size Folded Paper Deer Herd in Snow"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-12-origami-herd)**
 
 <details>
 <summary>提示词</summary>
@@ -651,7 +651,7 @@ A herd of about thirty deer stands in the snow of a wide valley floor at dawn, s
 <a id="fb-orig-12-super8-night-diner"></a>
 ### Super 8 Rain-Streaked Diner Booth Portrait at Midnight
 
-**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+**Freebeat original** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=fb-orig-12-super8-night-diner)**
 
 <details>
 <summary>提示词</summary>
@@ -668,9 +668,9 @@ Candid film still shot on grainy Super 8 tungsten color film from outside a rain
 <a id="meta-research-02-uyuni"></a>
 ### Salar de Uyuni Wet-Season Mirror
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-02-uyuni.jpg" width="260" alt="Salar de Uyuni Wet-Season Mirror" title="Salar de Uyuni Wet-Season Mirror"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-02-uyuni"><img src="previews/meta-research-02-uyuni.jpg" width="260" alt="Salar de Uyuni Wet-Season Mirror" title="Salar de Uyuni Wet-Season Mirror"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-02-uyuni)**
 
 <details>
 <summary>提示词</summary>
@@ -692,9 +692,9 @@ Pale warm cloud edges, cool blue-grey water and spacious tonal gradients. The be
 <a id="meta-research-04-deadvlei"></a>
 ### Deadvlei Dead Camelthorn Trees at Sunrise
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-04-deadvlei.jpg" width="260" alt="Deadvlei Dead Camelthorn Trees at Sunrise" title="Deadvlei Dead Camelthorn Trees at Sunrise"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-04-deadvlei"><img src="previews/meta-research-04-deadvlei.jpg" width="260" alt="Deadvlei Dead Camelthorn Trees at Sunrise" title="Deadvlei Dead Camelthorn Trees at Sunrise"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-04-deadvlei)**
 
 <details>
 <summary>提示词</summary>
@@ -716,9 +716,9 @@ Warm dune color, pale mineral ground and dark wood with carefully held highlight
 <a id="meta-research-05-kitchen-base"></a>
 ### Sunlit Top-Floor Kitchen With Sleeping Cat
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-05-kitchen-base.jpg" width="260" alt="Sunlit Top-Floor Kitchen With Sleeping Cat" title="Sunlit Top-Floor Kitchen With Sleeping Cat"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-05-kitchen-base"><img src="previews/meta-research-05-kitchen-base.jpg" width="260" alt="Sunlit Top-Floor Kitchen With Sleeping Cat" title="Sunlit Top-Floor Kitchen With Sleeping Cat"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-05-kitchen-base)**
 
 <details>
 <summary>提示词</summary>
@@ -734,9 +734,9 @@ First sun comes through the window at a low angle, so the table's edge and the c
 <a id="meta-research-09-longji-terraces"></a>
 ### Flooded Longji Rice Terraces in Morning Mist
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-09-longji-terraces.jpg" width="260" alt="Flooded Longji Rice Terraces in Morning Mist" title="Flooded Longji Rice Terraces in Morning Mist"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-09-longji-terraces"><img src="previews/meta-research-09-longji-terraces.jpg" width="260" alt="Flooded Longji Rice Terraces in Morning Mist" title="Flooded Longji Rice Terraces in Morning Mist"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-09-longji-terraces)**
 
 <details>
 <summary>提示词</summary>
@@ -758,9 +758,9 @@ Pearl-grey water, fresh green edges and dark wet earth. Build the beauty from fl
 <a id="meta-research-11-vermont-foliage"></a>
 ### Layered Vermont Hills in Peak October Foliage
 
-<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2"><img src="previews/meta-research-11-vermont-foliage.jpg" width="260" alt="Layered Vermont Hills in Peak October Foliage" title="Layered Vermont Hills in Peak October Foliage"></a>
+<a href="https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=muse-image-2&amp;prompt_id=meta-research-11-vermont-foliage"><img src="previews/meta-research-11-vermont-foliage.jpg" width="260" alt="Layered Vermont Hills in Peak October Foliage" title="Layered Vermont Hills in Peak October Foliage"></a>
 
-[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2)**
+[@AIatMeta](https://research.meta.ai/blog/muse-video2-and-image2) · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2&prompt_id=meta-research-11-vermont-foliage)**
 
 <details>
 <summary>提示词</summary>

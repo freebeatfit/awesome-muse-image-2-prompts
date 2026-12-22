@@ -222,7 +222,10 @@ class SyncTests(unittest.TestCase):
             with self.subTest(path=path):
                 urls = [unescape(u) for u in re.findall(r"https://freebeat\.ai/[^\s\"\)]+", readme)]
                 self.assertGreaterEqual(len(urls), 3)
-                self.assertTrue(all(u == build_readme.PAGE_URL for u in urls))
+                self.assertTrue(all(u.startswith(build_readme.PAGE_URL) for u in urls))
+                # Preview image and try link of the published entry, try link of the original one.
+                self.assertEqual(sum(u.endswith("&prompt_id=fal-example-1") for u in urls), 3)
+                self.assertEqual(sum(u.endswith("&prompt_id=fb-orig-1") for u in urls), 1)
                 self.assertIn(build_readme.SISTER_REPO, readme)
                 self.assertIn("**Freebeat original**", readme)
                 # Original entry has no preview image
