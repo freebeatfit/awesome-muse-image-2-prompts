@@ -10,7 +10,7 @@ try:
 except ImportError:
     from sync import CATEGORIES, ROOT, read_local, write_if_changed
 
-PAGE_URL = "https://freebeat.ai/ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2"
+PAGE_URL = "https://freebeat.ai/muse-image-2-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=muse-image-2"
 REPO = "https://github.com/freebeatfit/awesome-muse-image-2-prompts"
 SISTER_REPO = "https://github.com/freebeatfit/awesome-muse-video-2-prompts"
 README_LIMIT = 512_000
@@ -66,7 +66,7 @@ LABELS = {
         "Try Freebeat AI Image Generator",
         "Meta released **Muse Image 2.0** on December 16, 2026 for text-to-image generation and plain-language editing with **1 to 10 reference images** (see [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "This collection pairs verified published Muse Image 2 prompts with Freebeat original starter prompts built for precise edits, multi-image composition, typography, and editorial portraits. "
-        "Freebeat's AI image tool runs its best live image models today, and Muse Image 2 joins when it lands.",
+        "Muse Image 2 is live on Freebeat: open any prompt and generate or edit in your browser.",
         "README vs. Freebeat one-click tool",
         ("This README", "Freebeat one-click tool"),
         (
@@ -74,7 +74,7 @@ LABELS = {
             ("Inputs", "Manage text prompts and reference uploads by hand", "Text-to-image and reference-based image editing in one workspace"),
             ("Sizing", "Set custom pixel dimensions or ratios in code", "Pick common aspect ratios without writing parameters"),
             ("Video & music", "Still images only", "Turn finished stills into video with sound or a beat-synced music video"),
-            ("Live models", "Muse Image 2.0 prompt reference library", "Runs Freebeat's best live image models now; Muse Image 2 joins when it lands"),
+            ("Live models", "Muse Image 2.0 prompt reference library", "Runs Muse Image 2 now, for text to image and edits with 1 to 10 references"),
         ),
         "Contents",
         (
@@ -110,7 +110,7 @@ LABELS = {
         "打开 Freebeat AI 图像生成器",
         "Meta 于 2026 年 12 月 16 日发布 **Muse Image 2.0**，支持文生图以及最多 **1 到 10 张参考图**的自然语言改图与多图合成（参数见 [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)）。"
         "本仓库汇总公开发布的 Muse Image 2 真实提示词与预览图，并附带面向精准局部修改、多图合成、排版文字与杂志人像的 Freebeat 原创起步提示词。"
-        "Freebeat 图像工具目前已上线多款主力图像模型，Muse Image 2 上线后也将第一时间接入。",
+        "Muse Image 2 现已上线 Freebeat，打开浏览器就能生成或编辑图片。",
         "README 手动复制 vs. Freebeat 一键工具",
         ("本 README", "Freebeat 一键工具"),
         (
@@ -118,7 +118,7 @@ LABELS = {
             ("输入支持", "手动准备提示词与参考图上传", "同一工作台内完成文生图与参考图编辑"),
             ("画面尺寸", "需在请求中自行指定宽高或比例", "常用比例一键切换，无需手写参数"),
             ("视频与音乐", "仅限静态图片", "可将成图继续生成有声视频或踩点音乐视频"),
-            ("当前模型", "Muse Image 2.0 提示词参考库", "现已运行 Freebeat 主力图像模型，Muse Image 2 到位即接入"),
+            ("当前模型", "Muse Image 2.0 提示词参考库", "直接运行 Muse Image 2，支持文生图和 1 至 10 张参考图编辑"),
         ),
         "目录",
         (
@@ -154,7 +154,7 @@ LABELS = {
         "Freebeat AI 画像ジェネレーターを開く",
         "Meta は 2026 年 12 月 16 日に **Muse Image 2.0** を公開しました。テキストからの画像生成に加え、**1〜10 枚の参照画像**を使った自然言語による編集・合成に対応します（仕様は [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)）。"
         "本リポジトリでは、公開済みの Muse Image 2 実例プロンプトと、精密編集・複数画像合成・タイポグラフィ・エディトリアル人物写真向けの Freebeat オリジナルプロンプトを収録しています。"
-        "Freebeat の画像ツールでは現在トップクラスの公開画像モデルを利用でき、Muse Image 2 も対応次第追加されます。",
+        "Muse Image 2 は Freebeat で公開中です。ブラウザでそのまま生成・編集できます。",
         "README と Freebeat ワンクリックツールの比較",
         ("この README", "Freebeat ワンクリックツール"),
         (
@@ -162,7 +162,7 @@ LABELS = {
             ("入力", "テキストと参照画像の管理を手動で行う", "テキスト生成と参照画像編集を一つの画面で完結"),
             ("サイズ設定", "コードで解像度や比率を指定", "パラメータ入力なしで主要アスペクト比を選択"),
             ("動画・音楽", "静止画のみ", "作成した画像を音声付き動画やビート同期 MV へ展開"),
-            ("利用可能モデル", "Muse Image 2.0 プロンプト集", "現在は Freebeat の主要ライブ画像モデルを実行、Muse Image 2 は対応次第追加"),
+            ("利用可能モデル", "Muse Image 2.0 プロンプト集", "Muse Image 2 を実行。テキストからの生成と参照画像 1〜10 枚の編集に対応"),
         ),
         "目次",
         (
@@ -198,7 +198,7 @@ LABELS = {
         "Freebeat AI 이미지 생성기 열기",
         "Meta는 2026년 12월 16일 텍스트 투 이미지와 **참조 이미지 1~10장** 기반 자연어 편집을 지원하는 **Muse Image 2.0**을 공개했습니다(세부 사양: [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "이 저장소는 검증된 Muse Image 2 공개 프롬프트와 정밀 편집·다중 이미지 합성·타이포그래피·에디토리얼 인물용 Freebeat 오리지널 스타터 프롬프트를 함께 제공합니다. "
-        "Freebeat 이미지 도구는 현재 최신 라이브 이미지 모델을 실행하며, Muse Image 2는 지원 시점에 합류합니다.",
+        "Muse Image 2는 지금 Freebeat에서 사용할 수 있습니다. 브라우저에서 바로 생성하고 편집하세요.",
         "README vs. Freebeat 원클릭 도구",
         ("이 README", "Freebeat 원클릭 도구"),
         (
@@ -206,7 +206,7 @@ LABELS = {
             ("입력", "프롬프트와 참조 이미지 업로드를 직접 관리", "한 작업 공간에서 텍스트 생성과 참조 이미지 편집 지원"),
             ("크기·비율", "코드로 픽셀 크기나 비율을 직접 지정", "파라미터 입력 없이 자주 쓰는 비율을 바로 선택"),
             ("영상·음악", "정지 이미지만 지원", "완성 이미지를 사운드 영상이나 비트 동기화 뮤직비디오로 확장"),
-            ("지원 모델", "Muse Image 2.0 프롬프트 아카이브", "현재 Freebeat의 주력 라이브 이미지 모델 실행, Muse Image 2는 출시 연동 시 합류"),
+            ("지원 모델", "Muse Image 2.0 프롬프트 아카이브", "Muse Image 2 실행, 텍스트 이미지 생성과 참조 이미지 1~10장 편집 지원"),
         ),
         "목차",
         (
@@ -242,7 +242,7 @@ LABELS = {
         "Abrir o gerador de imagens do Freebeat",
         "A Meta lançou o **Muse Image 2.0** em 16 de dezembro de 2026 para criação de imagens a partir de texto e edição em linguagem natural com **1 a 10 imagens de referência** (veja [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "Esta coleção reúne prompts reais publicados do Muse Image 2 junto com prompts iniciais originais do Freebeat para edições precisas, composição com várias referências, tipografia e retratos editoriais. "
-        "A ferramenta de imagem do Freebeat já roda hoje seus melhores modelos ativos de imagem, e o Muse Image 2 entra assim que estiver disponível.",
+        "O Muse Image 2 já está no ar no Freebeat: gere ou edite imagens direto no navegador.",
         "README vs. ferramenta em um clique do Freebeat",
         ("Este README", "Ferramenta em um clique do Freebeat"),
         (
@@ -250,7 +250,7 @@ LABELS = {
             ("Entradas", "Organize prompts e uploads de referência manualmente", "Texto para imagem e edição com referências no mesmo espaço"),
             ("Formato", "Defina dimensões em pixels ou proporções no código", "Escolha proporções comuns sem digitar parâmetros"),
             ("Vídeo e música", "Apenas imagens estáticas", "Transforme a imagem em vídeo com som ou videoclipe sincronizado à batida"),
-            ("Modelos ativos", "Biblioteca de referência para Muse Image 2.0", "Roda hoje os melhores modelos de imagem do Freebeat; Muse Image 2 entra quando chegar"),
+            ("Modelos ativos", "Biblioteca de referência para Muse Image 2.0", "Roda o Muse Image 2 agora, com texto para imagem e edição com 1 a 10 referências"),
         ),
         "Índice",
         (
@@ -286,7 +286,7 @@ LABELS = {
         "Probar el generador de imágenes de Freebeat",
         "Meta lanzó **Muse Image 2.0** el 16 de diciembre de 2026 para generación texto a imagen y edición en lenguaje natural con **1 a 10 imágenes de referencia** (consulta [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "Esta colección combina prompts publicados y verificados de Muse Image 2 con prompts iniciales originales de Freebeat para ediciones precisas, composición multi-imagen, tipografía y retratos editoriales. "
-        "La herramienta de imagen de Freebeat ejecuta hoy sus mejores modelos activos de imagen, y Muse Image 2 se sumará en cuanto esté disponible.",
+        "Muse Image 2 ya está disponible en Freebeat: genera o edita imágenes directamente en el navegador.",
         "README vs. herramienta en un clic de Freebeat",
         ("Este README", "Herramienta en un clic de Freebeat"),
         (
@@ -294,7 +294,7 @@ LABELS = {
             ("Entradas", "Gestiona texto y subida de referencias a mano", "Texto a imagen y edición con referencias en el mismo espacio"),
             ("Tamaño", "Configura píxeles o proporciones en código", "Elige relaciones de aspecto habituales sin escribir parámetros"),
             ("Vídeo y música", "Solo imagen fija", "Convierte el resultado en vídeo con sonido o videoclip sincronizado al ritmo"),
-            ("Modelos activos", "Biblioteca de prompts para Muse Image 2.0", "Ejecuta hoy los mejores modelos de imagen de Freebeat; Muse Image 2 se unirá cuando llegue"),
+            ("Modelos activos", "Biblioteca de prompts para Muse Image 2.0", "Ejecuta Muse Image 2 ahora, con texto a imagen y edición con 1 a 10 referencias"),
         ),
         "Índice",
         (
@@ -330,7 +330,7 @@ LABELS = {
         "Essayer le générateur d’images Freebeat",
         "Meta a lancé **Muse Image 2.0** le 16 décembre 2026 pour la génération texte-image et l’édition en langage naturel avec **1 à 10 images de référence** (voir [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "Cette collection réunit des prompts Muse Image 2 publiés et vérifiés ainsi que des prompts de départ originaux Freebeat conçus pour l’édition précise, la composition multi-références, la typographie et le portrait éditorial. "
-        "L’outil image de Freebeat fait déjà tourner ses meilleurs modèles d’image en production aujourd’hui, et Muse Image 2 les rejoindra dès son arrivée.",
+        "Muse Image 2 est disponible sur Freebeat : générez ou modifiez vos images directement dans le navigateur.",
         "README vs outil en un clic Freebeat",
         ("Ce README", "Outil en un clic Freebeat"),
         (
@@ -338,7 +338,7 @@ LABELS = {
             ("Entrées", "Gérez prompts et envois de références manuellement", "Texte-image et édition avec références dans le même espace"),
             ("Format", "Définissez pixels ou ratios dans le code", "Choisissez les formats courants sans écrire de paramètres"),
             ("Vidéo et musique", "Image fixe uniquement", "Transformez l’image en vidéo sonorisée ou en clip calé sur le rythme"),
-            ("Modèles actifs", "Bibliothèque de référence Muse Image 2.0", "Exécute dès maintenant les meilleurs modèles image de Freebeat ; Muse Image 2 arrivera dès disponibilité"),
+            ("Modèles actifs", "Bibliothèque de référence Muse Image 2.0", "Exécute Muse Image 2 dès maintenant : texte en image et édition avec 1 à 10 références"),
         ),
         "Sommaire",
         (
@@ -374,7 +374,7 @@ LABELS = {
         "Freebeat AI-Bildgenerator öffnen",
         "Meta hat **Muse Image 2.0** am 16. Dezember 2026 für Text-zu-Bild und natürliche Bildbearbeitung mit **1 bis 10 Referenzbildern** veröffentlicht (Details in [MUSE-IMAGE-2-FACTS.md](MUSE-IMAGE-2-FACTS.md)). "
         "Diese Sammlung verbindet verifizierte veröffentlichte Muse-Image-2-Prompts mit Freebeat-Original-Starter-Prompts für präzise Edits, Multi-Image-Komposition, Typografie und Editorial-Porträts. "
-        "Das Bild-Tool von Freebeat läuft heute mit seinen besten Live-Bildmodellen; Muse Image 2 kommt hinzu, sobald es verfügbar ist.",
+        "Muse Image 2 ist auf Freebeat live: Bilder direkt im Browser generieren oder bearbeiten.",
         "README vs. Freebeat Ein-Klick-Tool",
         ("Dieses README", "Freebeat Ein-Klick-Tool"),
         (
@@ -382,7 +382,7 @@ LABELS = {
             ("Eingaben", "Prompts und Referenz-Uploads manuell verwalten", "Text-zu-Bild und Referenz-Bearbeitung an einem Ort"),
             ("Format", "Pixelmaße oder Seitenverhältnisse im Code angeben", "Gängige Formate ohne Parameter-Tippen wählen"),
             ("Video & Musik", "Nur Standbilder", "Bilder in Videos mit Ton oder taktsynchrone Musikvideos verwandeln"),
-            ("Live-Modelle", "Muse-Image-2.0-Prompt-Referenz", "Nutzt jetzt die besten Live-Bildmodelle von Freebeat; Muse Image 2 folgt zum Start"),
+            ("Live-Modelle", "Muse-Image-2.0-Prompt-Referenz", "Führt Muse Image 2 jetzt aus: Text-zu-Bild und Bearbeitung mit 1 bis 10 Referenzen"),
         ),
         "Inhalt",
         (
